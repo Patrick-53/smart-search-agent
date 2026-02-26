@@ -1,0 +1,9 @@
+tavily-python
+duckduckgo_search
+trafilatura
+langchain
+langchain-groq
+langgraph
+streamlit
+python-dotenv
+googlesearch-python
